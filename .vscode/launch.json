@@ -1,0 +1,92 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "profileCard",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/profile_card_design.dart"
+        },
+        {
+            "name": "travelPost",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/travelpost.dart"
+        },
+        {
+            "name": "product_design",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/product_design.dart"
+        },
+        {
+            "name": "eventicket",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/eventicket.dart"
+        },
+        {
+            "name": "design",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/design.dart"
+        },
+        {
+            "name": "RecipeCard",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/recipecard.dart"
+        },
+        {
+            "name": "MusicUI",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/music_ui.dart"
+        },
+        {
+            "name": "Card",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/card.dart"
+        },
+        {
+            "name": "CardPosition",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/card_position.dart"
+        },
+        {
+            "name": "ProductDetial",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/product_detial.dart"
+        },
+        {
+            "name": "Financial",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/financial.dart"
+        },
+        {
+            "name": "Weather Report",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/weather.dart"
+        },
+        {
+            "name": "User Testimonial",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/pratice_exercise/user_testimonial.dart"
+        },
+        {
+            "name": "ProfilPosition",
+            "request": "launch",
+            "type": "dart",
+            "program":"lib/rewrite/card_position.dart"
+        },
+    ]
+}
